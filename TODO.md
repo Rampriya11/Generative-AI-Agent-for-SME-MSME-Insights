@@ -1,0 +1,10 @@
+- [x] Update requirements.txt with langchain-community and other dependencies
+- [x] Fix syntax error in src/tools.py
+- [x] Update imports in src/rag_pipeline.py
+- [x] Update imports in src/agent.py
+- [x] Update imports in src/data_ingestion.py
+- [x] Install requirements
+- [x] Fix path in data_ingestion.py
+- [ ] Run data ingestion to create chroma_db
+- [ ] Run the Gradio app
+- [ ] Test with sample queries

@@ -1,0 +1,12 @@
+langchain
+langchain-community
+langchain-huggingface
+langchain-chroma
+langchain-ollama
+llama-index
+chromadb
+sentence-transformers
+gradio
+pandas
+transformers
+torch
